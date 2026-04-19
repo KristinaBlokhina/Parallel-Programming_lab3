@@ -1,0 +1,210 @@
+V "GNAT Lib v15"
+M P W=b
+P SS ZX
+
+RN
+RV SIMPLE_BARRIERS
+RV NO_ALLOCATORS
+RV NO_DELAY
+RV NO_DIRECT_BOOLEAN_OPERATORS
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTION_PROPAGATION
+RV NO_EXCEPTIONS
+RV NO_FIXED_POINT
+RV NO_IO
+RV NO_IMPLICIT_CONDITIONALS
+RV NO_LOCAL_ALLOCATORS
+RV NO_LOCAL_PROTECTED_OBJECTS
+RV NO_NESTED_FINALIZATION
+RV NO_PROTECTED_TYPE_ALLOCATORS
+RV NO_PROTECTED_TYPES
+RV NO_RELATIVE_DELAY
+RV NO_SECONDARY_STACK
+RV NO_STANDARD_ALLOCATORS_AFTER_ELABORATION
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_TASK_ALLOCATORS
+RV NO_TASK_HIERARCHY
+RV NO_TASKING
+RV NO_DEFAULT_INITIALIZATION
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLICIT_LOOPS
+RV MAX_PROTECTED_ENTRIES=2
+RV MAX_TASKS=1+
+RV MAX_ENTRY_QUEUE_LENGTH=1+
+
+U main%b		main.adb		38ccced9 NE OO SU
+W ada%s			ada.ads			ada.ali
+Z ada.calendar.delays%s	a-caldel.adb		a-caldel.ali
+W ada.command_line%s	a-comlin.adb		a-comlin.ali
+Z ada.exceptions%s	a-except.adb		a-except.ali
+Z ada.real_time%s	a-reatim.adb		a-reatim.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W ada.text_io%s		a-textio.adb		a-textio.ali
+Z system%s		system.ads		system.ali
+Z system.atomic_primitives%s  s-atopri.adb	s-atopri.ali
+Z system.concat_2%s	s-conca2.adb		s-conca2.ali
+Z system.concat_4%s	s-conca4.adb		s-conca4.ali
+Z system.concat_5%s	s-conca5.adb		s-conca5.ali
+Z system.concat_8%s	s-conca8.adb		s-conca8.ali
+Z system.finalization_primitives%s  s-finpri.adb  s-finpri.ali
+Z system.img_int%s	s-imgint.ads		s-imgint.ali
+Z system.parameters%s	s-parame.adb		s-parame.ali
+Z system.pool_global%s	s-pooglo.adb		s-pooglo.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+Z system.soft_links%s	s-soflin.adb		s-soflin.ali
+Z system.storage_elements%s  s-stoele.ads	s-stoele.ali
+Z system.storage_pools%s  s-stopoo.adb		s-stopoo.ali
+Z system.storage_pools.subpools%s  s-stposu.adb	s-stposu.ali
+Z system.task_info%s	s-tasinf.adb		s-tasinf.ali
+Z system.tasking%s	s-taskin.adb		s-taskin.ali
+Z system.tasking.protected_objects%s  s-taprob.adb  s-taprob.ali
+Z system.tasking.protected_objects.entries%s  s-tpoben.adb  s-tpoben.ali
+Z system.tasking.protected_objects.operations%s  s-tpobop.adb  s-tpobop.ali
+Z system.tasking.stages%s  s-tassta.adb		s-tassta.ali
+Z system.val_int%s	s-valint.ads		s-valint.ali
+
+D ada.ads		20260302071414 76789da1 ada%s
+D a-calend.ads		20260302071414 bf7f3cc9 ada.calendar%s
+D a-caldel.ads		20260302071414 9f20b83d ada.calendar.delays%s
+D a-comlin.ads		20260302071414 4aa66568 ada.command_line%s
+D a-except.ads		20260302071414 e7970cd9 ada.exceptions%s
+D a-finali.ads		20260302071414 bf4f806b ada.finalization%s
+D a-ioexce.ads		20260302071414 40018c65 ada.io_exceptions%s
+D a-reatim.ads		20260302071414 d11673fd ada.real_time%s
+D a-stream.ads		20260302071414 17477cbd ada.streams%s
+D a-string.ads		20260302071414 90ac6797 ada.strings%s
+D a-sttebu.ads		20260302071414 f1ad67a2 ada.strings.text_buffers%s
+D a-stuten.ads		20260302071414 c6ced0ae ada.strings.utf_encoding%s
+D a-tags.ads		20260302071414 fbca0ad5 ada.tags%s
+D a-textio.ads		20260302071414 34ef47de ada.text_io%s
+D a-unccon.ads		20260302071414 0e9b276f ada.unchecked_conversion%s
+D interfac.ads		20260302071414 9111f9c1 interfaces%s
+D i-c.ads		20260302071414 e94c966a interfaces.c%s
+D i-cstrin.ads		20260302071414 5409c1a4 interfaces.c.strings%s
+D i-cstrea.ads		20260302071414 ffd01b9d interfaces.c_streams%s
+D main.adb		20260419124136 4685ec6f main%b
+D system.ads		20260302071414 a869df9e system%s
+D s-atacco.ads		20260302071414 5868e3ba system.address_to_access_conversions%s
+D s-atopri.ads		20260302071414 e19c1d89 system.atomic_primitives%s
+D s-conca2.ads		20260302071414 b5fb73f7 system.concat_2%s
+D s-conca4.ads		20260302071414 33f85f3e system.concat_4%s
+D s-conca5.ads		20260302071414 4099d1db system.concat_5%s
+D s-conca8.ads		20260302071414 8d8f50c1 system.concat_8%s
+D s-crtl.ads		20260302071414 beb39b9e system.crtl%s
+D s-exctab.ads		20260302071414 91bef6ef system.exception_table%s
+D s-ficobl.ads		20260302071414 dc5161d4 system.file_control_block%s
+D s-finpri.ads		20260302071414 5970d55a system.finalization_primitives%s
+D s-finroo.ads		20260302071414 0a7c3ed4 system.finalization_root%s
+D s-imagei.ads		20260302071414 5e131ce0 system.image_i%s
+D s-imgint.ads		20260302071414 67e4edfb system.img_int%s
+D s-multip.ads		20260302071414 38ac9f73 system.multiprocessors%s
+D s-osinte.ads		20260302071414 35a74841 system.os_interface%s
+D s-oslock.ads		20260302071414 88eb514b system.os_locks%s
+D s-parame.ads		20260302071414 3597fc11 system.parameters%s
+D s-pooglo.ads		20260302071414 91708d21 system.pool_global%s
+D s-putima.ads		20260302071414 17291fe4 system.put_images%s
+D s-secsta.ads		20260302071414 578279f5 system.secondary_stack%s
+D s-soflin.ads		20260302071414 5d88fdea system.soft_links%s
+D s-stache.ads		20260302071414 0b81c1fe system.stack_checking%s
+D s-stausa.ads		20260302071414 5be75682 system.stack_usage%s
+D s-stalib.ads		20260302071414 1c9580f6 system.standard_library%s
+D s-stoele.ads		20260302071414 ccded4e8 system.storage_elements%s
+D s-stopoo.ads		20260302071414 e9fa2dd8 system.storage_pools%s
+D s-stposu.ads		20260302071414 e0b9fefd system.storage_pools.subpools%s
+D s-tasinf.ads		20260302071414 601f6b72 system.task_info%s
+D s-taspri.ads		20260302071414 602eebc0 system.task_primitives%s
+D s-taprop.ads		20260302071414 750673ca system.task_primitives.operations%s
+D s-taskin.ads		20260302071414 38289021 system.tasking%s
+D s-taprob.ads		20260302071414 acd6094d system.tasking.protected_objects%s
+D s-tpoben.ads		20260302071414 60ad3dae system.tasking.protected_objects.entries%s
+D s-tpobop.ads		20260302071414 5f548bb3 system.tasking.protected_objects.operations%s
+D s-tassta.ads		20260302071414 cca55c94 system.tasking.stages%s
+D s-traent.ads		20260302071414 c81cbf8c system.traceback_entries%s
+D s-unstyp.ads		20260302071414 fa2a7f59 system.unsigned_types%s
+D s-valint.ads		20260302071414 8bab724f system.val_int%s
+D s-valspe.ads		20260302071414 f810d31c system.val_spec%s
+D s-valuns.ads		20260302071414 f7ddb71d system.val_uns%s
+D s-valuei.ads		20260302071414 d9377ca5 system.value_i%s
+D s-vaispe.ads		20260302071414 8280550e system.value_i_spec%s
+D s-valueu.ads		20260302071414 a38d32a6 system.value_u%s
+D s-vauspe.ads		20260302071414 89269ba5 system.value_u_spec%s
+D s-vs_int.ads		20260302071414 06b6b724 system.vs_int%s
+D s-vs_uns.ads		20260302071414 e7f47a27 system.vs_uns%s
+D s-wchcon.ads		20260302071414 d9032363 system.wch_con%s
+D s-win32.ads		20260302071414 f77987dc system.win32%s
+G a e
+G c Z b b [main standard 4 11 none]
+X 1 ada.ads
+18K9*Ada 22e8 20|1r6 1r23 2r6 2r28
+X 4 a-comlin.ads
+40K13*Command_Line 148e21 20|2w10 2r32
+43V13*Argument_Count{natural} 20|159s10
+56V13*Argument{string} 20|169s37 170s37 171s39 172s39
+X 14 a-textio.ads
+58K13*Text_IO 785e16 20|1w10 1r27
+284U14*New_Line 20|193s4 215s4
+565U14*Put_Line 20|119s10 126s7 139s10 145s7 160s10 161s10 162s10 163s10
+. 164s10 165s10 187s4 188s4 189s4 190s4 191s4 192s4 216s4 217s4 222s7
+X 20 main.adb
+4U11*Main 4b11 223l5 223t9
+6A9 Buffer_Array(integer)<integer> 14r14
+8W19 Buffer_Type 8d32 14E7 19l8 19e19 21b19 53l8 53t19 104r52 130r52 154r33
+. 195r25
+8i32 Size{positive} 14r33 22r50 25r22 36r23
+9Y13 Put 9>18 22b13 31l11 31t14 117s14
+9i18 Item{integer} 24r26
+10Y13 Get 10<18 33b13 42l11 42t14 136s14
+10i18 Item{integer} 35m10
+11U17 Stop 44b17 47l11 47t15 209s18
+12V16 Is_Stopped{boolean} 49b16 52l11 52t21
+14a7 Data{6A9} 24r10 35r18
+15i7 In_Ptr{positive} 24r15 25r13 26r13 28r13 28r23
+16i7 Out_Ptr{positive} 35r23 36r13 37r13 39r13 39r24
+17i7 Count{natural} 22r42 30r10 30r19 33r43 41r10 41r19
+18b7 Stopped{boolean} 22r63 46r10 51r17
+22i18 Item{integer}
+33i18 Item{integer}
+55w14 Counters 67b19 102l8 102t16 111r10 121r33 135r17 138r10 141r33 205r14
+. 211r14 217r47 218r49
+56U17 Try_Add_Produced 56>35 56<56 68b17 76l11 76t27 111s19
+56i35 Total{positive} 68b35 70r24
+56b56 Success{boolean} 68b56 72m13 74m13
+57U17 Add_Consumed 78b17 81l11 81t23 138s19
+58V16 Get_Produced{natural} 83b16 86l11 86t23 121s42 217s56
+59V16 Get_Consumed{natural} 88b16 91l11 91t23 141s42 218s58
+60V16 Is_Production_Complete{boolean} 60>40 93b16 96l11 96t33 205s23
+60i40 Total{positive} 93b40 95r29
+61V16 Is_Consumption_Complete{boolean} 61>41 98b16 101l11 101t34 135s26 211s23
+61i41 Total{positive} 98b41 100r29
+63i7 Produced{natural} 70r13 71r13 71r25 85r17 95r17
+64i7 Consumed{natural} 80r10 80r22 90r17 100r17
+104T14 Producer 104d24 104d39 104d65 105b14 128l8 128t16 175r35 198r27
+104i24 Id{positive} 115r19 119r40 126r37
+104i65 Total{positive} 111r36 122r33
+106i7 Local_Count{natural} 114m10 114r25 115r31 127r30
+107i7 Value{integer} 115m10 117r18 120r33
+108b7 Success{boolean} 111m43 112r24
+130T14 Consumer 130d24 130d39 130d65 131b14 147l8 147t16 176r35 202r27
+130i24 Id{positive} 139r40 145r37
+130i65 Total{positive} 135r50 142r33
+132i7 Local_Count{natural} 137m10 137r25 146r30
+133i7 Value{integer} 136m18 140r33
+149i4 Buffer_Size{positive} 169m7 188r44 195r37
+150i4 Total_Items{positive} 170m7 189r44 198r54 202r54 205r46 211r47
+151i4 Num_Producers{positive} 171m7 190r42 197r18
+152i4 Num_Consumers{positive} 172m7 191r42 201r18
+154P9 Buffer_Access(8W19) 155r20
+155p4 Shared_Buffer{154P9} 195m4 198r39 202r39 209r4
+157U14 Parse_Arguments 157b14 173l8 173t23 185s4
+175P9 Producer_Access(104T14) 178r46
+176P9 Consumer_Access(130T14) 179r46
+178A9 Producer_Array(175P9)<integer> 181r16
+179A9 Consumer_Array(176P9)<integer> 182r16
+181a4 Producers{178A9} 198m7
+182a4 Consumers{179A9} 202m7
+197i8 I{integer} 198r17 198r36
+201i8 I{integer} 202r17 202r36
+X 44 s-stausa.ads
+207U14*Initialize 208i<c,__gnat_stack_usage_initialize>22
+272U14*Output_Results 276i<c,__gnat_stack_usage_output_results>22
+

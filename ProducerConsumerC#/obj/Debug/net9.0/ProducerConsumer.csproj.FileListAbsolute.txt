@@ -1,0 +1,14 @@
+C:\Users\celce\Desktop\ProducerConsumer\bin\Debug\net9.0\ProducerConsumer.exe
+C:\Users\celce\Desktop\ProducerConsumer\bin\Debug\net9.0\ProducerConsumer.deps.json
+C:\Users\celce\Desktop\ProducerConsumer\bin\Debug\net9.0\ProducerConsumer.runtimeconfig.json
+C:\Users\celce\Desktop\ProducerConsumer\bin\Debug\net9.0\ProducerConsumer.dll
+C:\Users\celce\Desktop\ProducerConsumer\bin\Debug\net9.0\ProducerConsumer.pdb
+C:\Users\celce\Desktop\ProducerConsumer\obj\Debug\net9.0\ProducerConsumer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\celce\Desktop\ProducerConsumer\obj\Debug\net9.0\ProducerConsumer.AssemblyInfoInputs.cache
+C:\Users\celce\Desktop\ProducerConsumer\obj\Debug\net9.0\ProducerConsumer.AssemblyInfo.cs
+C:\Users\celce\Desktop\ProducerConsumer\obj\Debug\net9.0\ProducerConsumer.csproj.CoreCompileInputs.cache
+C:\Users\celce\Desktop\ProducerConsumer\obj\Debug\net9.0\ProducerConsumer.dll
+C:\Users\celce\Desktop\ProducerConsumer\obj\Debug\net9.0\refint\ProducerConsumer.dll
+C:\Users\celce\Desktop\ProducerConsumer\obj\Debug\net9.0\ProducerConsumer.pdb
+C:\Users\celce\Desktop\ProducerConsumer\obj\Debug\net9.0\ProducerConsumer.genruntimeconfig.cache
+C:\Users\celce\Desktop\ProducerConsumer\obj\Debug\net9.0\ref\ProducerConsumer.dll
